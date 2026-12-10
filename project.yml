@@ -16,13 +16,13 @@ settings:
 packages:
   NabtoEdgeClient:
     url: https://github.com/nabto/edge-client-swift
-    from: 4.0.2
+    from: 4.1.0
   NabtoEdgeIamUtil:
     url: https://github.com/nabto/edge-iamutil-swift
-    from: 2.0.1
+    from: 2.1.0
   NabtoEdgeClientWebRTC:
     url: https://github.com/nabto/edge-client-swift-webrtc
-    from: 0.6.2
+    from: 0.7.0
 
 targets:
   EdgeWebRTCDemo:
