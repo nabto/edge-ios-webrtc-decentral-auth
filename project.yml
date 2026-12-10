@@ -16,7 +16,7 @@ settings:
 packages:
   NabtoEdgeClient:
     url: https://github.com/nabto/edge-client-swift
-    from: 4.0.2
+    from: 4.1.0
   NabtoEdgeIamUtil:
     url: https://github.com/nabto/edge-iamutil-swift
     from: 2.0.1
